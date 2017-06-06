@@ -1,1 +1,5 @@
-Welcome to the FileThief wiki!
+# 欢迎！
+这里是 FileThief 的 Wiki。
+所有旧版本的信息已经移动至存档，并且不再以中文提供。
+
+* 旧版本配置文件相关说明详见存档。
