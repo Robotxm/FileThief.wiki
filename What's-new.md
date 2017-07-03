@@ -1,3 +1,14 @@
+**2.0.1 Debug Ver (NO RELEASE)**
+Fixed: Raising an error when a driver is not accessible
+
+Fixed: If a driver doesn't have volume label, files will be put into 'Files' directory
+
+Fixed: A 'broken' button in Settings window
+
+Fixed: Cannot control the application by notify icon
+
+Removed: 'Exit' in notify icon's popup menu
+
 **2.0 Beta 1 (2.0.1.78 - Chinese)**
 
 Added: A configuration window
