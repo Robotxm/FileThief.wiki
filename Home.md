@@ -1,5 +1,4 @@
-# 欢迎！
-这里是 FileThief 的 Wiki。
-所有旧版本的信息已经移动至存档，并且不再以中文提供。
+# Welcome to FileThief Wiki!
+Up to now, FileThief is provided only in Chinese. It will be updated to support multi language in the future.
 
-* 旧版本配置文件相关说明详见存档。
+* For configuration about the old version, see archive.
