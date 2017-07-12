@@ -1,3 +1,11 @@
+**2.2.2 Debug Ver (NO RELEASE)**
+
+Add: Now you can copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mouting an ISO file**
+
+Fixed: Now you can leave the extension name *BLANK*
+
+Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
+
 **2.0.1 Debug Ver (NO RELEASE)**
 
 Improved: Using a separated thread when copying files 
