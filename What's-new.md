@@ -1,5 +1,7 @@
 **2.0.1 Debug Ver (NO RELEASE)**
 
+Improved: Using a separated thread when copying files 
+
 Fixed: Raising an error when a driver is not accessible
 
 Fixed: If a driver doesn't have volume label, files will be put into 'Files' directory
