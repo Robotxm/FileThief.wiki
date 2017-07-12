@@ -4,6 +4,8 @@ Add: Copy files from various removable drivers, such as Removable Hard Driver, D
 
 Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
 
+Adjusted: Now you can pause current process just by tray icon, but it won't guarantee that you can continue
+
 Fixed: Raising an error when you leave the extension name *BLANK*
 
 Fixed: Write log path to log file by mistake
