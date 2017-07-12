@@ -1,6 +1,6 @@
 **2.2.2 Debug Ver (NO RELEASE)**
 
-Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mouting an ISO file**
+Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
 
 Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
 
