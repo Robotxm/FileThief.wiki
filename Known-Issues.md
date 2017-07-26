@@ -4,6 +4,6 @@ If there is a empty driver, such a card reader without card inserted, an error w
 
 **Since 2.0 Beta 1**
 
-**Fixed in 2.2.2 Debug Ver.**
+**_Fixed in 2.2.2 Debug Ver._**
 
 Sometimes it will log twice for one file.
