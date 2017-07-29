@@ -2,6 +2,8 @@
 
 The same as **2.2.2 Debug Ver** and **2.0.1 Debug Ver**
 
+***
+
 ### 2.2.2 Debug Ver (NO RELEASE)
 
 Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
