@@ -1,4 +1,8 @@
-**2.2.2 Debug Ver (NO RELEASE)**
+### 2.3 (2.3.1.147 - Chinese)
+
+The same as **2.2.2 Debug Ver** and **2.0.1 Debug Ver**
+
+### 2.2.2 Debug Ver (NO RELEASE)
 
 Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
 
@@ -14,7 +18,7 @@ Fixed: Copy files whose extension names are begin with the value specified by mi
 
 ***
 
-**2.0.1 Debug Ver (NO RELEASE)**
+### 2.0.1 Debug Ver (NO RELEASE)
 
 Improved: Using a separated thread when copying files 
 
@@ -30,7 +34,7 @@ Removed: 'Exit' in notify icon's popup menu
 
 ***
 
-**2.0 Beta 1 (2.0.1.78 - Chinese)**
+### 2.0 Beta 1 (2.0.1.78 - Chinese)
 
 Added: A configuration window
 
@@ -40,6 +44,6 @@ Fixed: Raising an error when a path is not exist or cannot be accessed
 
 ***
 
-**1.0 (1.0.0.0)**
+### 1.0 (1.0.0.0)
 
 Added: First Release
