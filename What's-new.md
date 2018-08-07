@@ -1,11 +1,5 @@
 ### 2.3 (2.3.1.147 - Chinese)
 
-The same as **2.2.2 Debug Ver** and **2.0.1 Debug Ver**
-
-***
-
-### 2.2.2 Debug Ver (NO RELEASE)
-
 Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
 
 Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
@@ -17,10 +11,6 @@ Fixed: Raising an error when you leave the extension name *BLANK*
 Fixed: Write log path to log file by mistake
 
 Fixed: Copy files whose extension names are begin with the value specified by mistake
-
-***
-
-### 2.0.1 Debug Ver (NO RELEASE)
 
 Improved: Using a separated thread when copying files 
 
