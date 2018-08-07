@@ -1,6 +1,6 @@
 ## 2.4 (2.4.32.297 - Chinese)
 
-*The main functions of FileThief are going to be completed. As planned, I will only fix bugs in the future besides adding multi-language interface.*
+*The main functions of FileThief are going to be completed. As planned, I will only fix bugs in the future. As for multilingual interface, it may not be added anymore.*
 
 - Adjusted: Now Settings form uses tag pages so that its size will be smaller
 
