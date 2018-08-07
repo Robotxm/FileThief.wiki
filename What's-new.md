@@ -1,41 +1,47 @@
-### 2.3 (2.3.1.147 - Chinese)
+## 2.4 (2.4.32.297 - Chinese)
 
-Add: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
+*The main functions of FileThief are going to be completed. As planned, I will only fix bugs in the future besides adding multi-language interface.*
 
-Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
+- Adjusted: Now Settings form uses tag pages so that its size will be smaller
 
-Adjusted: Now you can pause current process just by tray icon, but it won't guarantee that you can continue
+- Removed: The image in About form has been removed
 
-Fixed: Raising an error when you leave the extension name *BLANK*
+- Removed: The planned 'Copy-To' function (copy files from saved folder to another place) has been removed
 
-Fixed: Write log path to log file by mistake
+## 2.3 (2.3.1.147 - Chinese)
 
-Fixed: Copy files whose extension names are begin with the value specified by mistake
+- Added: Copy files from various removable drivers, such as Removable Hard Driver, DVD-ROM, etc. **Note that files will also be copied when mounting an ISO file**
 
-Improved: Using a separated thread when copying files 
+- Adjusted: Windows XP is not supported any more in order to enable High DPI Aware
 
-Fixed: Raising an error when a driver is not accessible
+- Adjusted: Now you can pause current process just by tray icon, but it won't guarantee that you can continue
 
-Fixed: If a driver doesn't have volume label, files will be put into 'Files' directory
+- Fixed: Raising an error when you leave the extension name *BLANK*
 
-Fixed: A 'broken' button in Settings window
+- Fixed: Write log path to log file by mistake
 
-Fixed: Cannot control the application by notify icon
+- Fixed: Copy files whose extension names are begin with the value specified by mistake
 
-Removed: 'Exit' in notify icon's popup menu
+- Improved: Using a separated thread when copying files 
 
-***
+- Fixed: Raising an error when a driver is not accessible
 
-### 2.0 Beta 1 (2.0.1.78 - Chinese)
+- Fixed: If a driver doesn't have volume label, files will be put into 'Files' directory
 
-Added: A configuration window
+- Fixed: A 'broken' button in Settings window
 
-Added: Many new settings, such as matching file name using Regular Expressions
+- Fixed: Cannot control the application by notify icon
 
-Fixed: Raising an error when a path is not exist or cannot be accessed
+- Removed: 'Exit' in notify icon's popup menu
 
-***
+## 2.0 Beta 1 (2.0.1.78 - Chinese)
 
-### 1.0 (1.0.0.0)
+- Added: A configuration window
 
-Added: First Release
+- Added: Many new settings, such as matching file name using Regular Expressions
+
+- Fixed: Raising an error when a path is not exist or cannot be accessed
+
+## 1.0 (1.0.0.0)
+
+- Added: First Release
